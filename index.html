@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>GPS Mlayu</title>
+
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+
+    <body>
+
+        <h1>GPS Mlayu 🚀🐢</h1>
+        <p>Perhitungan BBM dan Tracking Perjalanan</p>
+
+        <!-- Formulir input -->
+        <div id="formPage">
+
+            <form class="form-container">
+
+                <label>Nama Motor</label>
+                <input type="text" id="namaMotor">
+
+                <label>Konsumsi BBM (KM / Liter)</label>
+                <input type="number" id="konsumsiBbm">
+
+                <label>Jarak Tempuh (KM)</label>
+                <input type="number" id="jarakTempuh">
+
+                <label>
+                    <input type="checkbox" id="pp">
+                    Pulang Pergi (PP)
+                </label>
+
+                <label>Jenis Bensin</label>
+
+                <select id="bensin">
+                    <option>Pertalite</option>
+                    <option>Pertamax</option>
+                    <option>Pertamax Turbo</option>
+                </select>
+
+                <button type="button" id="gasBtn">
+                    GAS!
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- Hasil perhitungan -->
+        <div id="hasilPage">
+
+            <div id="hasil"></div>
+
+        </div>
+
+        <!-- GPS Tracking -->
+        <div id="trackingPage">
+
+            <div id="tracking">
+
+                <h2>GPS Tracking</h2>
+
+                <div class="speed-box">
+                    <span id="kecepatan">0</span>
+                    <small>km/jam</small>
+                </div>
+
+                <p class="speed-label">
+                    GPS Mlayu
+                </p>
+
+                <div class="stats-row">
+
+                    <div class="card">
+                        <h3>⚡ Max</h3>
+                        <p><span id="maxSpeed">0</span> km/jam</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>📊 Rata-rata</h3>
+                        <p><span id="avgSpeed">0</span> km/jam</p>
+                    </div>
+
+                </div>
+
+                <div class="stats-row">
+
+                    <div class="card">
+                        <h3>Jarak</h3>
+                        <p><span id="jarakDitempuh">0</span> KM</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Durasi</h3>
+                        <p id="timer">00:00:00</p>
+                    </div>
+
+                </div>
+
+                <div class="stats-row">
+
+                    <div class="card">
+                        <h3>📍 Status GPS</h3>
+                        <p id="statusGps">Aktif</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>🛰 Akurasi</h3>
+                        <p><span id="accuracy">0</span> m</p>
+                    </div>
+
+                </div>
+
+                <button id="stopBtn">
+                    STOP
+                </button>
+
+                <button id="lanjutBtn">Lanjutkan</button>
+                <button id="selesaiBtn">Selesai</button>
+
+            </div>
+
+        </div>
+
+        <!--Perjalanan-->
+        <div id="summaryPage">
+
+            <h2>Perjalanan Selesai</h2>
+
+            <div class="stats-row">
+
+                <div class="card">
+                    <h3>📍 Jarak</h3>
+                    <p><span id="summaryJarak"></span> KM</p>
+                </div>
+
+                <div class="card">
+                    <h3>⏱ Durasi</h3>
+                    <p><span id="summaryWaktu"></span></p>
+                </div>
+
+            </div>
+
+            <diV class="stats-row">
+
+                <div class="card">
+                    <h3>⚡ Max Speed</h3>
+                    <p><span id="summaryMaxSpeed"></span></p>
+                </div>
+
+                <div class="card">
+                    <h3>📊 Rata-rata</h3>
+                    <p><span id="summaryAvgSpeed"></span></p>
+                </div>
+
+            </diV>
+
+            <p>
+                <strong>Motor :</strong>
+                <span id="summaryMotor"></span>
+            </p>
+
+            <p>
+                <strong>Mode :</strong>
+                <span id="summaryMode"></span>
+            </p>
+
+            <p>
+                <strong>Bensin :</strong>
+                <span id="summaryBensin"></span>
+            </p>
+
+            <button id="restartBtn">
+                Perjalan Baru
+            </button>
+
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
